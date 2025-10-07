@@ -1,0 +1,5 @@
+﻿Задание:
+Сделайте генератор лиц аниме на основе датасета www.kaggle.com...nime-faces
+(можно взять часть данных)
+
+https://www.kaggle.com/soumikrakshit/anime-faces
